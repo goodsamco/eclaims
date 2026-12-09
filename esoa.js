@@ -1439,6 +1439,10 @@ const extraItems = {
             label: "👩🏿‍⚕️CLAROS, DARWIN",
             value: "150125752315"
         },
+       {
+            label: "👩🏽‍⚕️HERNANDEZ, JOSE HELWIN",
+            value: "110004012424"
+        },
         {
             label: "💉GAITANO, BERNICE LYNN",
             value: "110019469615"
